@@ -143,7 +143,7 @@ export const VERIFY = {
     ],
     lesson: { en: "SEBI-registered brokers and advisers collect money through validated '@valid' UPI handles that you can check on SEBI Check. A personal-looking handle is often a rented 'mule' account.",
       hi: "SEBI-registered brokers aur advisers '@valid' UPI handle se paisa lete hain jo SEBI Check pe verify ho sakta hai. Personal jaisa handle aksar kiraye ka 'mule' account hota hai." },
-    link: { href: 'https://www.sebi.gov.in/sebi_check.html', label: { en: 'Open SEBI Check', hi: 'SEBI Check kholo' } },
+    link: { href: 'https://siportal.sebi.gov.in/intermediary/sebi-check', label: { en: 'Open SEBI Check', hi: 'SEBI Check kholo' } },
   },
   tax: {
     title: { en: 'Does SEBI collect a “profit tax”?', hi: 'Kya SEBI “profit tax” leta hai?' },
@@ -257,7 +257,7 @@ export const TOOLS = [
   { en: 'Call 1930, the national cyber fraud helpline', hi: '1930 pe call karein (national cyber fraud helpline)', href: 'tel:1930' },
   { en: 'Report at cybercrime.gov.in', hi: 'cybercrime.gov.in pe report karein', href: 'https://cybercrime.gov.in' },
   { en: 'Check an adviser on SEBI’s intermediary list', hi: 'SEBI intermediary list pe adviser check karein', href: 'https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes' },
-  { en: 'Check a UPI handle on SEBI Check', hi: 'SEBI Check pe UPI handle check karein', href: 'https://www.sebi.gov.in/sebi_check.html' },
+  { en: 'Check a UPI handle on SEBI Check', hi: 'SEBI Check pe UPI handle check karein', href: 'https://siportal.sebi.gov.in/intermediary/sebi-check' },
   { en: 'SEBI investor support', hi: 'SEBI investor support', href: 'https://investor.sebi.gov.in/Investor-support.html' },
 ];
 
