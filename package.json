@@ -1,0 +1,14 @@
+{
+  "name": "innercircle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Survive a stock-tip scam, then run one. A 6-minute fraud-prevention simulation for India.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node tests/check-content.mjs"
+  }
+}

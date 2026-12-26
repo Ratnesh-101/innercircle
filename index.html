@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InnerCircle · Survive a stock-tip scam, then run one</title>
+  <meta name="description" content="A 6-minute simulation of India's biggest cyber-fraud: the WhatsApp-style VIP stock-tip group and fake trading app. Survive it, flip to the scammer's console, then run the con yourself.">
+  <meta property="og:title" content="InnerCircle · Survive a stock-tip scam">
+  <meta property="og:description" content="3 of every 4 rupees Indians lost to cyber fraud in 2025 went to investment scams. Can you get through 3 days in the group?">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/">
+  <meta property="og:image" content="/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="/assets/og.png">
+  <meta name="theme-color" content="#0a0e13">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/embed.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="topbar">
+    <div class="tb-left" style="display:flex;align-items:center"><button class="brand" data-go="home" aria-label="InnerCircle home"><span class="logo" aria-hidden="true"></span><span class="brand-text">InnerCircle</span></button><span class="sim-mark">Simulation<span class="long"> · fictional names · no real money</span></span></div>
+    <nav class="site-nav" id="siteNav" aria-label="Sections">
+      <ul>
+        <li><a href="#scam" data-nav="scam">The scam</a></li>
+        <li><a href="#how" data-nav="how">How it works</a></li>
+        <li><a href="#modes" data-nav="modes">Ways to play</a></li>
+        <li><a href="#banks" data-nav="banks">For banks</a></li>
+        <li><a href="#checks" data-nav="checks">Real checks</a></li>
+        <li><a href="#evidence" data-nav="evidence">Evidence</a></li>
+      </ul>
+      <button class="nav-play" id="navPlay" type="button"><span>Play</span> <i aria-hidden="true">▶</i></button>
+    </nav>
+    <div class="topbar-actions">
+      <div class="seg" role="group" aria-label="Language">
+        <button data-lang="en" aria-pressed="true">EN</button>
+        <button data-lang="hi" aria-pressed="false">Hinglish</button>
+      </div>
+      <button class="icon-btn" id="bigText" aria-pressed="false" title="Large text" aria-label="Large text">A<span>A</span></button>
+      <button class="icon-btn" id="openSources" title="Sources and method" aria-label="Sources and method">?</button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+  <noscript><p style="padding:2rem;color:#fff">InnerCircle needs JavaScript to run the simulation.</p></noscript>
+</body>
+</html>
