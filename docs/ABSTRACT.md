@@ -44,11 +44,11 @@ Quickest path (about 2 minutes):
 2. Open the point-of-payment link, press Continue to see the pause, then change the note to "rent" and the amount to 2000 to see it go through.
 3. For the full experience (about 6 minutes), open the live demo and press Start.
 
-- Live demo: https://YOUR-DEPLOYED-URL (full run about 6 minutes)
-- One-minute auto-played run for judges: https://YOUR-DEPLOYED-URL/?mode=demo
-- Hinglish parent mode: https://YOUR-DEPLOYED-URL/?lang=hi&mode=quick
-- Point-of-payment concept: https://YOUR-DEPLOYED-URL/?mode=embed
-- Repository: https://github.com/YOUR-USERNAME/innercircle
+- Live demo: https://innercircle-flax.vercel.app (full run about 6 minutes)
+- One-minute auto-played run for judges: https://innercircle-flax.vercel.app/?mode=demo
+- Hinglish parent mode: https://innercircle-flax.vercel.app/?lang=hi&mode=quick
+- Point-of-payment concept: https://innercircle-flax.vercel.app/?mode=embed
+- Repository: https://github.com/Ratnesh-101/innercircle
 - Video: https://YOUR-VIDEO-LINK
 
 ## Built with

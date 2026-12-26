@@ -101,7 +101,7 @@ vercel --prod
 
 ### After deploying
 
-- Make the link preview absolute so WhatsApp shows the image: `node scripts/set-url.mjs https://YOUR-APP.vercel.app`, then commit and push again.
+- Make the link preview absolute so WhatsApp shows the image: `node scripts/set-url.mjs https://innercircle-flax.vercel.app`, then commit and push again.
 - Open `/`, `/?lang=hi`, `/?lang=hi&mode=quick` and `/?mode=demo` once each.
 - Check the share link on the results page opens your deployed URL.
 
